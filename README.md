@@ -1,10 +1,15 @@
 # SeasonalViT and GloSeaN
 
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20JSTARS-00629B)](https://doi.org/10.1109/JSTARS.2026.3710845)
+[![Dataset](https://img.shields.io/badge/Dataset-GloSeaN%20on%20Hugging%20Face-FFD21E)](https://huggingface.co/datasets/IdoFaran/GloSeaN)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue)](LICENSE)
+
 Official code for **"SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting"**
 (IEEE JSTARS, 2026), and the **GloSeaN** (Global Seasonal NDVI Archive) dataset.
 
 **Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11595919) ·
-DOI [10.1109/JSTARS.2026.3710845](https://doi.org/10.1109/JSTARS.2026.3710845)
+DOI [10.1109/JSTARS.2026.3710845](https://doi.org/10.1109/JSTARS.2026.3710845)<br>
+**Dataset: [GloSeaN on Hugging Face](https://huggingface.co/datasets/IdoFaran/GloSeaN)**
 
 SeasonalViT forecasts future NDVI from multi-decadal seasonal image sequences. A
 Swin-T spatial encoder embeds each seasonal image, and a dual-scale temporal transformer
@@ -13,6 +18,10 @@ single forward pass.
 
 ## GloSeaN dataset
 
+> **Download: [huggingface.co/datasets/IdoFaran/GloSeaN](https://huggingface.co/datasets/IdoFaran/GloSeaN)**
+>
+> The dataset card describes the shard format and shows how to load single samples.
+
 | Attribute | Value |
 |---|---|
 | Locations | 200,000 tiles (250,000 sampled from [SSL4EO-L](https://arxiv.org/abs/2306.09424), filtered for completeness) |
@@ -20,9 +29,6 @@ single forward pass.
 | Tile size | 256 × 256 pixels at 30 m (Landsat), NDVI as float16 |
 | Format | safetensors training shards with nodata masks (5.5 TB) |
 | License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
-
-**Download:** [huggingface.co/datasets/IdoFaran/GloSeaN](https://huggingface.co/datasets/IdoFaran/GloSeaN).
-The dataset card describes the shard format and shows how to load single samples.
 
 | Hugging Face folder | Tiles | Paper split(s) |
 |---|---|---|
